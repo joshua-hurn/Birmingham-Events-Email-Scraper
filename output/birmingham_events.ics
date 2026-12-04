@@ -8,253 +8,335 @@ X-WR-CALDESC:Curated Birmingham, AL Music, Comedy Podcasts, Food & Theater
 X-WR-CALNAME:Birmingham Curated Events
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
-SUMMARY:🎵 American Aquarium with David Wimbish @ Saturn Birmingham
-DTSTART;TZID=America/Chicago:20261210T200000
-DTEND;TZID=America/Chicago:20261210T230000
-DTSTAMP:20261126T221150Z
-UID:bham-event-7bc12eb7b695b6ea@brave-fermi.local
+SUMMARY:🎵 The Lemon Twigs w/ Danny Ayala @ Saturn Birmingham
+DTSTART;TZID=America/Chicago:20261208T200000
+DTEND;TZID=America/Chicago:20261208T224500
+DTSTAMP:20261204T081718Z
+UID:bham-event-7b635ca2d86d4f5b@brave-fermi.local
 CATEGORIES:Live Music
-DESCRIPTION:Category: Live Music\nWhy it matched: Directly resonates with 
- your love for Jason Isbell\, The Avett Brothers\, and Alabama Shakes with 
- authentic Southern songwriting and driving guitar melodies.\nPrice: $30.50
- \n\nBJ Barham and American Aquarium bring their gritty\, earnest Carolina 
- roots rock and alt-country storytelling to Saturn\, joined by David Wimbis
- h.\n\nTickets / Info: https://saturnbirmingham.com/calendar/
+DESCRIPTION:Category: Live Music\nWhy it matched: Direct musical parallel 
+ to The Flaming Lips\, The Strokes\, MGMT\, Beck\, and Beck-era indie songw
+ riting.\nPrice: $32.60\n\nLong Island power-pop and psych-rock prodigies T
+ he Lemon Twigs bring their baroque-tinged harmonies and vintage rock chops
+  to Saturn alongside Danny Ayala.\n\nTickets / Info: https://saturnbirming
+ ham.com/calendar/
 LOCATION:Saturn Birmingham\, Birmingham\, AL
 URL:https://saturnbirmingham.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎵 The Lemon Twigs @ Saturn Birmingham
-DTSTART;TZID=America/Chicago:20261208T200000
-DTEND;TZID=America/Chicago:20261208T230000
-DTSTAMP:20261126T221150Z
-UID:bham-event-6dee052ef9cef8b1@brave-fermi.local
+SUMMARY:🎵 American Aquarium w/ David Wimbish @ Saturn Birmingham
+DTSTART;TZID=America/Chicago:20261210T200000
+DTEND;TZID=America/Chicago:20261210T230000
+DTSTAMP:20261204T081718Z
+UID:bham-event-2aaea0334a120159@brave-fermi.local
 CATEGORIES:Live Music
-DESCRIPTION:Category: Live Music\nWhy it matched: Flawless match for your 
- affinity for retro-indie innovators like Beck\, The Flaming Lips\, MGMT\, 
- and The Strokes.\nPrice: $32.60\n\nBrothers Brian and Michael D'Addario br
- ing their critically lauded blend of 60s/70s baroque pop and power-pop har
- monies to the Avondale district.\n\nTickets / Info: https://saturnbirmingh
- am.com/calendar/
+DESCRIPTION:Category: Live Music\nWhy it matched: Unmistakable synergy wit
+ h Jason Isbell\, The Avett Brothers\, and Alabama Shakes.\nPrice: $30.50\n
+ \nBJ Barham and alt-country stalwarts American Aquarium take over Saturn f
+ or an evening of southern grit\, vivid lyricism\, and heartland rock\, sup
+ ported by David Wimbish.\n\nTickets / Info: https://saturnbirmingham.com/c
+ alendar/
 LOCATION:Saturn Birmingham\, Birmingham\, AL
 URL:https://saturnbirmingham.com/calendar/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎵 Futurebirds - Far Out Country Tour @ All Good Beverage Co
+DTSTART;TZID=America/Chicago:20261211T200000
+DTEND;TZID=America/Chicago:20261211T231500
+DTSTAMP:20261204T081718Z
+UID:bham-event-72b55e31f131f861@brave-fermi.local
+CATEGORIES:Live Music
+DESCRIPTION:Category: Live Music\nWhy it matched: Direct match for listene
+ rs of Jason Isbell\, The Allman Brothers Band\, Blues Traveler\, and Khrua
+ ngbin.\nPrice: From $45.00\n\nAthens\, GA cosmic-country and psych-rock fa
+ vorites Futurebirds bring their high-energy\, reverb-soaked rock and roll 
+ to All Good Beverage Co for their winter tour.\n\nTickets / Info: https://
+ www.stubhub.com/futurebirds-birmingham-tickets-12-11-2026/event/156094392/
+LOCATION:All Good Beverage Co\, Birmingham\, AL
+URL:https://www.stubhub.com/futurebirds-birmingham-tickets-12-11-2026/even
+ t/156094392/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:🎙️ Ali Siddiq: The Custom Fit Tour @ BJCC Concert Hall
 DTSTART;TZID=America/Chicago:20261204T190000
-DTEND;TZID=America/Chicago:20261204T210000
-DTSTAMP:20261126T221150Z
+DTEND;TZID=America/Chicago:20261204T213000
+DTSTAMP:20261204T081718Z
 UID:bham-event-63f79b585f56733d@brave-fermi.local
 CATEGORIES:Comedy & Podcasts
-DESCRIPTION:Category: Comedy & Podcasts\nWhy it matched: Appeals directly 
- to your comedic palette featuring conversational\, podcast-favorite headli
- ners like Theo Von\, Dan Soder\, and Shane Gillis.\nPrice: $39.50 - $93.00
- \n\nMaster storyteller Ali Siddiq headlines the BJCC Concert Hall with his
-  Custom Fit Tour\, offering hilarious and unfiltered real-life narratives.
- \n\nTickets / Info: https://www.inbirmingham.com/events/
+DESCRIPTION:Category: Comedy & Podcasts\nWhy it matched: Essential for fan
+ s of raw\, narrative stand-up like Dan Soder\, Rory Scovel\, and Theo Von'
+ s conversational podcast circuit.\nPrice: $40.00–$86.00\n\nAcclaimed sta
+ nd-up comedian and prolific storyteller Ali Siddiq brings The Custom Fit T
+ our to the BJCC Concert Hall for an intimate\, phone-free evening of poign
+ ant humor and autobiographical storytelling.\n\nTickets / Info: https://in
+ birmingham.com/events/
 LOCATION:BJCC Concert Hall\, Birmingham\, AL
-URL:https://www.inbirmingham.com/events/
+URL:https://inbirmingham.com/events/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🍽️ Open Up to Wonder: Holiday Open House at Pepper Place @ Pe
- pper Place
-DTSTART;TZID=America/Chicago:20261203T160000
-DTEND;TZID=America/Chicago:20261203T190000
-DTSTAMP:20261126T221150Z
-UID:bham-event-f0fd7cdc4d44a5b2@brave-fermi.local
+SUMMARY:🍽️ Holiday Traditions Farmers Market: Season Finale @ Pepper 
+ Place
+DTSTART;TZID=America/Chicago:20261212T070000
+DTEND;TZID=America/Chicago:20261212T120000
+DTSTAMP:20261204T081718Z
+UID:bham-event-99c4e009506fae9f@brave-fermi.local
 CATEGORIES:Food & Drink
-DESCRIPTION:Category: Food & Drink\nWhy it matched: Highlights your favore
- d Pepper Place district with culinary pop-ups\, artisanal foods\, and fest
- ive neighborhood gathering.\nPrice: Free admission (Food & drinks for purc
- hase)\n\nPepper Place transforms into a winter stroll with open houses at 
- Odette Collective\, specialty bites from The Son of a Butcher\, craft maca
- rons\, and seasonal cocktails under the lights.\n\nTickets / Info: https:/
- /www.inbirmingham.com/events/
+DESCRIPTION:Category: Food & Drink\nWhy it matched: Essential outing at Pe
+ pper Place\, combining Birmingham's celebrated culinary culture with commu
+ nity artisan food purveyors.\nPrice: Free admission\n\nThe final market Sa
+ turday of 2026 at historic Pepper Place\, showcasing fresh Alabama-grown p
+ roduce\, artisanal cheese\, fresh breads\, pastries\, local roasters\, and
+  curated holiday gifts from statewide makers.\n\nTickets / Info: https://p
+ epperplacemarket.com/
 LOCATION:Pepper Place\, Birmingham\, AL
-URL:https://www.inbirmingham.com/events/
+URL:https://pepperplacemarket.com/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎙️ Landon Bryant: 'Twas the Night Before Christmas\, Y'all @ 
- Stardome Comedy Club
-DTSTART;TZID=America/Chicago:20261209T190000
-DTEND;TZID=America/Chicago:20261209T203000
-DTSTAMP:20261126T221150Z
-UID:bham-event-4eacae6991fd0783@brave-fermi.local
-CATEGORIES:Comedy & Podcasts
-DESCRIPTION:Category: Comedy & Podcasts\nWhy it matched: Pairs smoothly wi
- th your enjoyment of Southern observational stand-ups like Dusty Slay and 
- Nate Bargatze.\nPrice: $36.99\n\nSouthern humorist and internet favorite L
- andon Bryant (@landontalks) brings his sharp\, affectionate observations o
- n Southern quirks and holiday culture to the stage.\n\nTickets / Info: htt
- ps://www.stardome.com/
-LOCATION:Stardome Comedy Club\, Birmingham\, AL
-URL:https://www.stardome.com/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Cracker: 30 Years of 'The Golden Age' @ WorkPlay
-DTSTART;TZID=America/Chicago:20261219T200000
-DTEND;TZID=America/Chicago:20261219T223000
-DTSTAMP:20261126T221150Z
-UID:bham-event-cfde20171f4f4024@brave-fermi.local
+SUMMARY:🎵 Preservation Hall Jazz Band: Creole Christmas @ Alys Stephens
+  Center
+DTSTART;TZID=America/Chicago:20261220T190000
+DTEND;TZID=America/Chicago:20261220T213000
+DTSTAMP:20261204T081718Z
+UID:bham-event-593775336acd3174@brave-fermi.local
 CATEGORIES:Live Music
-DESCRIPTION:Category: Live Music\nWhy it matched: A direct bridge to your 
- 90s alt-rock and blues-rock collection\, including Blues Traveler and The 
- Goo Goo Dolls.\nPrice: From $27.50\n\nAlt-rock pioneers Cracker celebrate 
- three decades of their seminal 1996 record 'The Golden Age' inside WorkPla
- y's intimate theater setting.\n\nTickets / Info: https://workplay.com/even
- ts/
-LOCATION:WorkPlay\, Birmingham\, AL
-URL:https://workplay.com/events/
+DESCRIPTION:Category: Live Music\nWhy it matched: World-class roots and ja
+ zz musicianship aligned with fans of Beck and Southern funk/groove (having
+  frequently collaborated with modern indie artists).\nPrice: $35.00–$75.
+ 00\n\nNew Orleans' most iconic musical ambassadors bring their exuberant\,
+  brass-heavy Creole Christmas to Jemison Concert Hall\, fusing Crescent Ci
+ ty second-line grooves with holiday classics.\n\nTickets / Info: https://w
+ ww.alysstephens.org/events/
+LOCATION:Alys Stephens Center\, Birmingham\, AL
+URL:https://www.alysstephens.org/events/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🍽️ Holiday Gift Market at The Farmers Market at Pepper Place 
- @ Pepper Place
-DTSTART;TZID=America/Chicago:20261205T070000
-DTEND;TZID=America/Chicago:20261205T120000
-DTSTAMP:20261126T221150Z
-UID:bham-event-3ec17e96790026a5@brave-fermi.local
-CATEGORIES:Food & Drink
-DESCRIPTION:Category: Food & Drink\nWhy it matched: Essential weekend trad
- ition at Pepper Place combining Birmingham's best local food artisans and 
- farm-to-table makers.\nPrice: Free admission\n\nThe nationally acclaimed F
- armers Market at Pepper Place hosts its dedicated Holiday Gift Market with
-  regional produce\, specialty Southern food makers\, artisanal baked goods
- \, and hot breakfast vendors.\n\nTickets / Info: https://www.pepperplacema
- rket.com/
-LOCATION:Pepper Place\, Birmingham\, AL
-URL:https://www.pepperplacemarket.com/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 A Very Birmingham Christmas Live! @ Saturn Birmingham
-DTSTART;TZID=America/Chicago:20261203T190000
-DTEND;TZID=America/Chicago:20261203T220000
-DTSTAMP:20261126T221150Z
-UID:bham-event-b5d4894ba89eb6a6@brave-fermi.local
+SUMMARY:🎵 Kendall Street Company: Yodeling Astroman Tour @ Saturn Birmi
+ ngham
+DTSTART;TZID=America/Chicago:20261211T200000
+DTEND;TZID=America/Chicago:20261211T230000
+DTSTAMP:20261204T081718Z
+UID:bham-event-ad1cbec25dbfc0da@brave-fermi.local
 CATEGORIES:Live Music
-DESCRIPTION:Category: Live Music\nWhy it matched: Features prominent Birmi
- ngham musicians associated with the indie and roots scenes you enjoy at Sa
- turn.\nPrice: Free Event\n\nA festive community indie showcase featuring a
-  stacked bill of Birmingham luminaries including Taylor Hollingsworth\, Ja
- net Simpson\, Cash Langdon\, and Will Stewart.\n\nTickets / Info: https://
- saturnbirmingham.com/calendar/
+DESCRIPTION:Category: Live Music\nWhy it matched: Direct alignment with ja
+ m and roots favorites like moe.\, Dave Matthews Band\, and Blues Traveler.
+ \nPrice: $23.50\n\nEclectic Virginia jam outfit Kendall Street Company bri
+ ngs their genre-bending blend of psychedelic rock\, jazz\, funk\, and blue
+ grass to Avondale with openers Squeeze The Squid.\n\nTickets / Info: https
+ ://saturnbirmingham.com/calendar/
 LOCATION:Saturn Birmingham\, Birmingham\, AL
 URL:https://saturnbirmingham.com/calendar/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎭 Holiday Spectacular 2026 @ Red Mountain Theatre
-DTSTART;TZID=America/Chicago:20261203T193000
-DTEND;TZID=America/Chicago:20261203T214500
-DTSTAMP:20261126T221150Z
-UID:bham-event-1bb070838839912e@brave-fermi.local
-CATEGORIES:Theater & Plays
-DESCRIPTION:Category: Theater & Plays\nWhy it matched: Staged at your favo
- rite regional theatre campus\, Red Mountain Theatre\, delivering Broadway-
- caliber staging and vocals.\nPrice: From $40.00\n\nRed Mountain Theatre's 
- signature holiday production features 75 youth ensemble performers and Bir
- mingham's top musical theatre talents performing seasonal hits and carols.
- \n\nTickets / Info: https://redmountaintheatre.org/wp-content/uploads/2026
- /09/2627-Holiday-logo-only-1024x714.png
-LOCATION:Red Mountain Theatre\, Birmingham\, AL
-URL:https://redmountaintheatre.org/wp-content/uploads/2026/09/2627-Holiday
- -logo-only-1024x714.png
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:✨ Glow Wild: Adults Only (18+) Night @ Birmingham Zoo
-DTSTART;TZID=America/Chicago:20261203T170000
-DTEND;TZID=America/Chicago:20261203T210000
-DTSTAMP:20261126T221150Z
-UID:bham-event-0c9e437c4277d855@brave-fermi.local
-CATEGORIES:Local & Fun
-DESCRIPTION:Category: Local & Fun\nWhy it matched: A distinctive nighttime
-  outing blending illuminated outdoor atmosphere\, local craft drinks\, and
-  festive local fun.\nPrice: $25.00 in advance / $27.00 gate\n\nAn exclusiv
- e 18+ evening to experience over one million lights and hundreds of handcr
- afted animal lantern displays\, complete with spiked hot chocolate\, seaso
- nal bites\, and nighttime trails.\n\nTickets / Info: https://www.birmingha
- mzoo.com/events/
-LOCATION:Birmingham Zoo\, Birmingham\, AL
-URL:https://www.birminghamzoo.com/events/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:🎵 Get the Led Out @ Iron City Bham
-DTSTART;TZID=America/Chicago:20261206T200000
-DTEND;TZID=America/Chicago:20261206T230000
-DTSTAMP:20261126T221150Z
-UID:bham-event-31f0f12e40a07d76@brave-fermi.local
+SUMMARY:🎵 Cracker - 30 Years of 'The Golden Age' @ WorkPlay
+DTSTART;TZID=America/Chicago:20261219T200000
+DTEND;TZID=America/Chicago:20261219T224500
+DTSTAMP:20261204T081718Z
+UID:bham-event-cfde20171f4f4024@brave-fermi.local
 CATEGORIES:Live Music
-DESCRIPTION:Category: Live Music\nWhy it matched: Hits the sweet spot for 
- your appreciation of classic rock titans like The Allman Brothers Band and
-  Bob Seger.\nPrice: $30.00 - $45.00\n\nDubbed 'The American Led Zeppelin\,
- ' this six-piece ensemble delivers an expansive\, studio-accurate classic 
- rock celebration under the lights at Iron City.\n\nTickets / Info: https:/
- /ironcitybham.com/events/
-LOCATION:Iron City Bham\, Birmingham\, AL
-URL:https://ironcitybham.com/events/
+DESCRIPTION:Category: Live Music\nWhy it matched: Directly fits 90s altern
+ ative rock sensibilities akin to Blues Traveler\, Bob Seger\, and The Goo 
+ Goo Dolls.\nPrice: $27.50\n\nAlt-rock trailblazers Cracker celebrate the 3
+ 0th anniversary of their acclaimed album 'The Golden Age'\, rocking the in
+ timate WorkPlay theater with classic hits and razor-sharp roots-rock groov
+ es.\n\nTickets / Info: https://workplay.com/events/
+LOCATION:WorkPlay\, Birmingham\, AL
+URL:https://workplay.com/events/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎭 The Magic City Nutcracker @ Lyric Theatre
-DTSTART;TZID=America/Chicago:20261203T183000
-DTEND;TZID=America/Chicago:20261203T203000
-DTSTAMP:20261126T221150Z
-UID:bham-event-a9512f1d23bf9721@brave-fermi.local
-CATEGORIES:Theater & Plays
-DESCRIPTION:Category: Theater & Plays\nWhy it matched: Showcases top-tier 
- regional stage performance in the historic\, acoustically rich Lyric Theat
- re downtown.\nPrice: $38.03+\n\nMagic City Performing Arts presents the 13
- th annual community Nutcracker at the historic Lyric Theatre\, featuring t
- he debut of the Birmingham Metropolitan Ballet.\n\nTickets / Info: https:/
- /lyricbham.com/events/
-LOCATION:Lyric Theatre\, Birmingham\, AL
-URL:https://lyricbham.com/events/
+SUMMARY:🎵 The Format: Unplugged @ WorkPlay
+DTSTART;TZID=America/Chicago:20261206T193000
+DTEND;TZID=America/Chicago:20261206T220000
+DTSTAMP:20261204T081718Z
+UID:bham-event-7a5faf1f27e09932@brave-fermi.local
+CATEGORIES:Live Music
+DESCRIPTION:Category: Live Music\nWhy it matched: Directly matches user ta
+ stes in earnest indie rock like Death Cab for Cutie\, Guster\, and Bon Ive
+ r.\nPrice: From $41.50\n\nNate Ruess and Sam Means bring their seminal ind
+ ie-pop/rock outfit The Format to WorkPlay for a special stripped-down\, ac
+ oustic 'Unplugged' performance.\n\nTickets / Info: https://workplay.com/ev
+ ents/
+LOCATION:WorkPlay\, Birmingham\, AL
+URL:https://workplay.com/events/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎙️ Sommore Live in Birmingham @ Stardome Comedy Club
-DTSTART;TZID=America/Chicago:20261204T190000
-DTEND;TZID=America/Chicago:20261204T204500
-DTSTAMP:20261126T221150Z
-UID:bham-event-ebdb57b55db9639f@brave-fermi.local
+SUMMARY:🎙️ Funny Marco: Live Stand-Up & Open Thoughts Tour @ Stardome
+  Comedy Club
+DTSTART;TZID=America/Chicago:20261211T190000
+DTEND;TZID=America/Chicago:20261211T210000
+DTSTAMP:20261204T081718Z
+UID:bham-event-c414494e7d4423a8@brave-fermi.local
 CATEGORIES:Comedy & Podcasts
-DESCRIPTION:Category: Comedy & Podcasts\nWhy it matched: Stardome is one o
- f your top local spots\, offering premier stand-up comedy matching your in
- terest in high-caliber national touring acts.\nPrice: $40.00 - $55.00\n\nT
- railblazing 'Queen of Comedy' Sommore commands the main showroom at Stardo
- me with her quick-witted\, frank\, and stylish stand-up.\n\nTickets / Info
- : https://www.stardome.com/
+DESCRIPTION:Category: Comedy & Podcasts\nWhy it matched: Matches the user'
+ s strong interest in comedy podcasters like Shane Gillis\, Matt McCusker\,
+  and Theo Von.\nPrice: $35.00–$55.00\n\nThe breakout viral comic and mas
+ termind behind the podcast 'Open Thoughts with Funny Marco' brings his del
+ ightfully uncomfortable\, sharp\, off-the-wall stand-up style to the Stard
+ ome showroom.\n\nTickets / Info: https://www.stardome.com/
 LOCATION:Stardome Comedy Club\, Birmingham\, AL
 URL:https://www.stardome.com/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎭 It's A Wonderful Life LIVE! @ Terrific New Theatre
+SUMMARY:✨ Saturn Holiday Market @ Saturn Birmingham
+DTSTART;TZID=America/Chicago:20261213T120000
+DTEND;TZID=America/Chicago:20261213T160000
+DTSTAMP:20261204T081718Z
+UID:bham-event-93c779c2b55b9ceb@brave-fermi.local
+CATEGORIES:Local & Fun
+DESCRIPTION:Category: Local & Fun\nWhy it matched: Quirky\, indie communit
+ y gathering inside one of Birmingham's coolest music rooms.\nPrice: Free\n
+ \nCurated by New Rose Gardens & Vintage\, Saturn packs its venue with ecce
+ ntric local vendors\, vintage clothing\, oddities\, pop-culture memorabili
+ a\, coffee\, and cocktails in an all-ages holiday gathering.\n\nTickets / 
+ Info: https://saturnbirmingham.com/calendar/
+LOCATION:Saturn Birmingham\, Birmingham\, AL
+URL:https://saturnbirmingham.com/calendar/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎙️ Danae Hays Live at Stardome @ Stardome Comedy Club
+DTSTART;TZID=America/Chicago:20261216T190000
+DTEND;TZID=America/Chicago:20261216T210000
+DTSTAMP:20261204T081718Z
+UID:bham-event-dabdba60755e83db@brave-fermi.local
+CATEGORIES:Comedy & Podcasts
+DESCRIPTION:Category: Comedy & Podcasts\nWhy it matched: Great match for f
+ ans of fast-paced southern podcast comedians like Fortune Feimster and Dus
+ ty Slay.\nPrice: $33.99\n\nAlabama native and comedic powerhouse Danae Hay
+ s headlines the Stardome\, delivering side-splitting character impressions
+ \, southern storytelling\, and unapologetic physical comedy.\n\nTickets / 
+ Info: https://www.stardome.com/
+LOCATION:Stardome Comedy Club\, Birmingham\, AL
+URL:https://www.stardome.com/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:✨ The Moth Open Mic StorySLAM: HOME FOR THE HOLIDAYS @ Saturn Bi
+ rmingham
+DTSTART;TZID=America/Chicago:20261207T190000
+DTEND;TZID=America/Chicago:20261207T213000
+DTSTAMP:20261204T081718Z
+UID:bham-event-2c4b0204cc41119a@brave-fermi.local
+CATEGORIES:Local & Fun
+DESCRIPTION:Category: Local & Fun\nWhy it matched: Perfect fit for comedy/
+ podcast lovers who appreciate genuine storytelling and Saturn's unique mid
+ -century space aesthetic.\nPrice: $20.50\n\nSaturn hosts The Moth's iconic
+  open mic storytelling competition\, inviting locals to prepare a five-min
+ ute true story reflecting on homecoming\, families\, and seasonal nostalgi
+ a.\n\nTickets / Info: https://saturnbirmingham.com/calendar/
+LOCATION:Saturn Birmingham\, Birmingham\, AL
+URL:https://saturnbirmingham.com/calendar/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🍽️ Avondale Holiday Market & Sip @ Avondale Brewing Company
+DTSTART;TZID=America/Chicago:20261212T130000
+DTEND;TZID=America/Chicago:20261212T170000
+DTSTAMP:20261204T081718Z
+UID:bham-event-61dcf9eaba899a93@brave-fermi.local
+CATEGORIES:Food & Drink
+DESCRIPTION:Category: Food & Drink\nWhy it matched: Combines Birmingham's 
+ premier craft brewery setting with open-air food\, drinks\, and shopping.
+ \nPrice: Free admission\n\nAvondale Brewing Company opens up its outdoor s
+ pace for an afternoon of seasonal craft brews\, specialty holiday cocktail
+ s\, local food bites\, and regional craft vendors.\n\nTickets / Info: http
+ s://www.avondalebrewing.com/calendar-tickets
+LOCATION:Avondale Brewing Company\, Birmingham\, AL
+URL:https://www.avondalebrewing.com/calendar-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎭 It's A Wonderful Life: LIVE! @ Terrific New Theatre
 DTSTART;TZID=America/Chicago:20261210T193000
-DTEND;TZID=America/Chicago:20261210T213000
-DTSTAMP:20261126T221150Z
+DTEND;TZID=America/Chicago:20261210T211500
+DTSTAMP:20261204T081718Z
 UID:bham-event-59b18b740c5de727@brave-fermi.local
 CATEGORIES:Theater & Plays
-DESCRIPTION:Category: Theater & Plays\nWhy it matched: Directly supports y
- our favored black-box theatrical venue\, Terrific New Theatre\, celebratin
- g its 40th anniversary season.\nPrice: $30.00\n\nRavenswood Productions re
- turns to Terrific New Theatre's stage for an intimate\, live-radio-play st
- yled adaptation of Frank Capra's holiday classic.\n\nTickets / Info: https
- ://terrificnewtheatre.com/
+DESCRIPTION:Category: Theater & Plays\nWhy it matched: Intimate theatrical
+  charm staged at one of the user's favorite homegrown Birmingham downtown 
+ playhouses.\nPrice: $32.30\n\nRavenswood Radio Theatre transforms TNT into
+  a 1940s live radio broadcast studio where six actors perform Frank Capra'
+ s timeless classic complete with live Foley sound effects and post-show mi
+ lk and cookies.\n\nTickets / Info: https://terrificnewtheatre.com/
 LOCATION:Terrific New Theatre\, Birmingham\, AL
 URL:https://terrificnewtheatre.com/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:✨ Regions Center Christmas Lighting Celebration @ Regions Center
-  Plaza
-DTSTART;TZID=America/Chicago:20261127T163000
-DTEND;TZID=America/Chicago:20261127T173000
-DTSTAMP:20261126T221150Z
-UID:bham-event-7d3da01b468aef59@brave-fermi.local
+SUMMARY:🎭 Holiday Spectacular 2026 @ Red Mountain Theatre
+DTSTART;TZID=America/Chicago:20261210T193000
+DTEND;TZID=America/Chicago:20261210T214500
+DTSTAMP:20261204T081718Z
+UID:bham-event-a4ea80d86ef725e2@brave-fermi.local
+CATEGORIES:Theater & Plays
+DESCRIPTION:Category: Theater & Plays\nWhy it matched: Birmingham's premie
+ r regional theater experience inside their state-of-the-art Parkside Arts 
+ Campus.\nPrice: From $40.00\n\nRed Mountain Theatre's signature holiday pr
+ oduction features sparkling dance numbers\, stellar vocal solos\, and 75 y
+ oung performing ensemble members alongside top regional theater talent.\n
+ \nTickets / Info: https://redmountaintheatre.org/season-tickets-shows/
+LOCATION:Red Mountain Theatre\, Birmingham\, AL
+URL:https://redmountaintheatre.org/season-tickets-shows/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🎭 Alabama Ballet Presents George Balanchine's The Nutcracker @ 
+ BJCC Concert Hall
+DTSTART;TZID=America/Chicago:20261212T180000
+DTEND;TZID=America/Chicago:20261212T203000
+DTSTAMP:20261204T081718Z
+UID:bham-event-8963406aefd29cd7@brave-fermi.local
+CATEGORIES:Theater & Plays
+DESCRIPTION:Category: Theater & Plays\nWhy it matched: A prestigious cultu
+ ral staple at the BJCC Concert Hall delivering top-tier orchestral and cla
+ ssical dance performance.\nPrice: $45.00–$95.00\n\nOne of only eight com
+ panies in the world licensed by the George Balanchine Trust to perform thi
+ s quintessential holiday ballet\, accompanied live by the Alabama Symphony
+  Orchestra.\n\nTickets / Info: https://www.bjcc.org/
+LOCATION:BJCC Concert Hall\, Birmingham\, AL
+URL:https://www.bjcc.org/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:✨ 2026 Year In Review - Trivia Night with Adam Measel @ Saturn B
+ irmingham
+DTSTART;TZID=America/Chicago:20261215T200000
+DTEND;TZID=America/Chicago:20261215T223000
+DTSTAMP:20261204T081718Z
+UID:bham-event-2e4ad3946762455a@brave-fermi.local
 CATEGORIES:Local & Fun
-DESCRIPTION:Category: Local & Fun\nWhy it matched: An iconic downtown Magi
- c City ritual that kicks off the winter season just steps from the histori
- c theater district.\nPrice: Free Event\n\nThe day-after-Thanksgiving downt
- own tradition illuminating the 30-story Regions Center tower with its illu
- minated tree\, stocking\, and wreath skyline designs\, accompanied by musi
- c and hot chocolate.\n\nTickets / Info: https://www.inbirmingham.com/event
- s/
-LOCATION:Regions Center Plaza\, Birmingham\, AL
+DESCRIPTION:Category: Local & Fun\nWhy it matched: Fun\, local mid-week so
+ cial event combining craft beer\, games\, and music trivia at Saturn.\nPri
+ ce: Free\n\nWrap up 2026 with a high-energy\, humor-packed pub trivia sess
+ ion led by Adam Measel at Saturn\, covering all things pop culture\, music
+ \, weird news\, and local Birmingham lore.\n\nTickets / Info: https://satu
+ rnbirmingham.com/calendar/
+LOCATION:Saturn Birmingham\, Birmingham\, AL
+URL:https://saturnbirmingham.com/calendar/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🍽️ The Nick's Annual Martini Party @ The Nick
+DTSTART;TZID=America/Chicago:20261210T190000
+DTEND;TZID=America/Chicago:20261210T235900
+DTSTAMP:20261204T081718Z
+UID:bham-event-c115af837dc48441@brave-fermi.local
+CATEGORIES:Food & Drink
+DESCRIPTION:Category: Food & Drink\nWhy it matched: A legendary Birmingham
+  local watering-hole ritual combining drink culture with dirty rock lounge
+  history.\nPrice: $10.00\n\nBirmingham's longest-running rock 'n' roll div
+ e bar trades beer cans for cocktail glasses for its annual holiday cocktai
+ l bash with specialty martinis\, great conversation\, and late-night local
+  charm.\n\nTickets / Info: https://www.thenickrocks.com/events/
+LOCATION:The Nick\, Birmingham\, AL
+URL:https://www.thenickrocks.com/events/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:✨ City of Birmingham Holiday Block Party & Tree Lighting @ Birmi
+ ngham City Hall & Linn Park
+DTSTART;TZID=America/Chicago:20261206T160000
+DTEND;TZID=America/Chicago:20261206T190000
+DTSTAMP:20261204T081718Z
+UID:bham-event-44eb37ffb03688cf@brave-fermi.local
+CATEGORIES:Local & Fun
+DESCRIPTION:Category: Local & Fun\nWhy it matched: Vibrant\, high-energy c
+ ommunity celebration gathering the entire downtown Magic City scene.\nPric
+ e: Free\n\nA lively civic street party right outside Birmingham City Hall 
+ featuring local food trucks\, community DJs\, family-friendly inflatables
+ \, and the official countdown to illuminate the city Christmas tree at 17:
+ 30.\n\nTickets / Info: https://www.inbirmingham.com/events/
+LOCATION:Birmingham City Hall & Linn Park\, Birmingham\, AL
 URL:https://www.inbirmingham.com/events/
 END:VEVENT
 END:VCALENDAR
